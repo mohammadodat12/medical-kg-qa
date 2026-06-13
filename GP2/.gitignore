@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Data artifacts (large / license-restricted)
+*.faiss
+*.pkl
+*.ttl
+*.RRF
+kg_relations.csv
+
+# OS
+.DS_Store
